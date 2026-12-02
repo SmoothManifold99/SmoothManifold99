@@ -2,7 +2,8 @@
 
 🎓 Theoretical Physics  
 💻 Python | Mathematica | C++  
-📈 Quantitative Finance & Stochastic Calculus  
+📈 Quantitative Finance & Stochastic Calculus 
+🧠 Machine Learning | Deep Learning
 🔬 Mathematical Physics | QFT | Integrable Systems
 
 ---
@@ -16,6 +17,7 @@ Currently exploring:
 - Numerical methods
 - Quantitative finance
 - Machine learning
+- Deep learning
 - Scientific computing
 - CFTs/SCFTs
 - String Theory
