@@ -1,9 +1,13 @@
 # Hi, I'm Filippo 🇮🇹
 
 🎓 Theoretical Physics  
+
 💻 Python | Mathematica | C++  
-📈 Quantitative Finance & Stochastic Calculus 
+
+📈 Quantitative Finance & Stochastic Calculus
+
 🧠 Machine Learning | Deep Learning
+
 🔬 Mathematical Physics | QFT | Integrable Systems
 
 ---
