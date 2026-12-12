@@ -16,7 +16,7 @@
 
 I graduated in theoretical physics of the fundamental interactions, studying QFT, GR and Cosmology!
 
-Currently exploring:
+Current interests:
 - Stochastic calculus
 - Numerical methods
 - Quantitative finance
